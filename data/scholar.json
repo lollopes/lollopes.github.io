@@ -1,12 +1,12 @@
 {
-  "generated_at": "2026-12-19T10:06:34.986370+00:00",
+  "generated_at": "2026-12-26T11:01:24.432542+00:00",
   "profile": {
     "name": "Lorenzo Pes",
     "scholar_url": "https://scholar.google.com/citations?user=tCzijDwAAAAJ&hl=en",
     "tue_url": "https://research.tue.nl/en/persons/lorenzo-pes",
     "orcid": "https://orcid.org/0000-0002-8151-9327",
     "affiliation": "PhD Candidate, Eindhoven University of Technology",
-    "citedby": 47,
+    "citedby": 49,
     "hindex": 3,
     "i10index": 2
   },
@@ -29,14 +29,14 @@
       "title": "Hardware-In-The-Loop Training of a 4f Optical Correlator with Logarithmic Complexity Reduction for CNNs",
       "year": "2025",
       "venue": "Optical Fiber Communication Conference, Tu3F. 3, 2025",
-      "citations": 3,
+      "citations": 4,
       "url": null
     },
     {
       "title": "Active Dendrites Enable Efficient Continual Learning in Time-To-First-Spike Neural Networks",
       "year": "2024",
       "venue": "2024 6th IEEE International Conference on Artificial Intelligence Circuits \u2026, 2024",
-      "citations": 17,
+      "citations": 18,
       "url": null
     },
     {
